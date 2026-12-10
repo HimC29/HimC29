@@ -14,7 +14,7 @@ Full-stack web developer • Python & Node.js • Embedded systems (ESP32, Ardui
 
 ---
 
-## Featured Project
+## Featured Projects
 
 ### [HC-SoundBox](https://github.com/HimC29/hc-soundbox)
 
@@ -26,6 +26,20 @@ A custom ESP32-based music player with an OLED screen, SD card storage, physical
 - Handling audio playback from SD card
 - Designing physical controls (buttons/navigation)
 - Making everything run smoothly on limited hardware
+
+---
+
+### [ApexTracker](https://github.com/HimC29/apextracker)
+
+A cross-platform Formula 1 companion app built with React Native and Expo for tracking race results, championship standings, and season schedules. It started as a way to check race results on mobile and grew into a multi-screen data hub powered by live F1 API data.
+
+**What I worked on:**
+- Cross-platform mobile UI with Expo Router and React Native (iOS, Android, and Web)
+- Live Formula 1 data integration using the Jolpica F1 API
+- Shared client-side caching with React Context and custom hooks to avoid duplicate API requests
+- Reusable UI components including leaderboards, segmented toggles, and pull-to-refresh views
+- Responsive tablet layouts and automatic light/dark theme support
+
 
 ---
 
@@ -42,7 +56,7 @@ A custom ESP32-based music player with an OLED screen, SD card storage, physical
 
 ## Technologies & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=linux,html,css,js,bootstrap,expressjs,nodejs,mongodb,python,arduino,git,bash&perline=6)](#)
+[![My Skills](https://skillicons.dev/icons?i=linux,html,css,js,react,expressjs,nodejs,mongodb,python,arduino,git,bash&perline=6)](#)
 
 ### Other things I’ve worked with
 - ESP32 / Arduino projects
