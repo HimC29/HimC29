@@ -49,7 +49,7 @@ A Formula 1 companion app built with React Native and Expo (Android today, iOS i
 ## Connect With Me
 
 <div>
-<a href="https://himc29.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-himc29.github.io%2Fportfolio-22201E?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://himc29.dev/"><img src="https://img.shields.io/badge/Portfolio-himc29.dev-22201E?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://github.com/HimC29"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="mailto:hello@himc29.dev"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://makerworld.com/en/@himc29"><img src="https://img.shields.io/badge/MakerWorld-ffffff?style=for-the-badge&logoColor=000000"></a>
