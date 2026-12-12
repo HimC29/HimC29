@@ -13,7 +13,7 @@ Full-stack web developer • Python & Node.js • Embedded systems (ESP32, Ardui
 </p>
 
 <p align="center">
-<a href="https://himc29.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-himc29.github.io%2Fportfolio-22201E?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://himc29.dev/"><img src="https://img.shields.io/badge/Portfolio-himc29.dev-22201E?style=for-the-badge" alt="Portfolio"></a>
 </p>
 
 ---
