@@ -85,10 +85,10 @@ I like taking projects past the breadboard stage, so I also work on the physical
 
 ## Projects
 
-### [URL-Shortener](https://github.com/HimC29/URL-Shortener)
-A full-stack URL shortener (Express + MongoDB) with custom short links, a saved-links manager, and original-URL lookup.
+### [url@himc29](https://github.com/HimC29/url-at-himc29)
+A full-stack URL shortener (Flask + React + SQLite) with random 6-character links, destination preview, 30-day expiry, and rate-limiting + captcha abuse protection.
 
-**Live demo:** https://url-shortener-86s2.onrender.com/
+**Live demo:** https://url.himc29.dev/
 
 ---
 
