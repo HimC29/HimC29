@@ -95,7 +95,7 @@ A full-stack URL shortener (Flask + React + SQLite) with random 6-character link
 ### [Shell-Motorsports-Collection-Web-Controller](https://github.com/HimC29/Shell-Motorsports-Collection-Web-Controller)
 A no-install Web Bluetooth controller for Shell RC cars that handles the car's encrypted BLE protocol, with a touch-friendly layout, turbo mode, and a live battery readout.
 
-**Live demo:** https://himc29.github.io/Shell-Motorsports-Collection-Web-Controller/
+**Live demo:** https://shellrc.himc29.dev/
 
 ---
 
