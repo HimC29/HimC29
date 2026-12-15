@@ -110,6 +110,17 @@ A Bad Apple!! music-video player modded into IronOS firmware for Pinecil-class s
 
 ---
 
+### [AsyncBitMatrix](https://github.com/HimC29/AsyncBitMatrix)
+A lightweight, non-blocking C++ Arduino library for scanning keypad matrices — it returns a raw uint16_t bitmask (up to 16 keys, multi-key rollover included) and leaves debouncing and edge detection to the developer.
+
+**Highlights:**
+- Zero blocking — no delay() or long loops that freeze the microcontroller
+- Multi-key rollover — multiple simultaneous key presses detected natively
+- Unopinionated raw data — a uint16_t bitmask snapshot (up to 16 keys), with debouncing and edge detection handled by the developer
+- Ultra-lightweight footprint
+
+---
+
 ### [camera-to-ascii-color](https://github.com/HimC29/camera-to-ascii-color)
 Turns a webcam feed into live green ASCII art in the terminal, with grayscale conversion and frame skipping to keep it smooth.
 
