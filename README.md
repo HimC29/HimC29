@@ -59,7 +59,7 @@ A Formula 1 companion app built with React Native and Expo (Android today, iOS i
 
 ## Technologies & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=linux,html,css,js,react,expressjs,nodejs,mongodb,python,arduino,git,bash&perline=6)](#)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,expressjs,nodejs,mongodb,sqlite,python,c,arduino,linux,git,bash&perline=7)](#)
 
 ### Other things I’ve worked with
 - ESP32 / Arduino projects (C / C++, PlatformIO)
