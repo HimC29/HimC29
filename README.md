@@ -121,6 +121,17 @@ A lightweight, non-blocking C++ Arduino library for scanning keypad matrices —
 
 ---
 
+### [Arduino Acoustic Levitator](https://github.com/HimC29/arduino-acoustic-levitator)
+An acoustic levitation system that suspends styrofoam beads in mid-air using a 40 kHz standing wave between opposing ultrasonic transducers — driven by an Arduino + DRV8833, with a custom 3D-printed alignment fixture.
+
+**Highlights:**
+- 40 kHz acoustic standing wave — opposing transducers trap tiny particles at the pressure nodes between them
+- Direct hardware-timer firmware generates a precise phase-opposed square wave without loading the CPU clock
+- Custom 3D-printed fixture keeps the transducers axially aligned — even a few millimetres of offset prevents levitation
+- DRV8833 H-bridge + MT3608 boost converter drive the transducers at high amplitude, with schematics and STL files in the repo
+
+---
+
 ### [camera-to-ascii-color](https://github.com/HimC29/camera-to-ascii-color)
 Turns a webcam feed into live green ASCII art in the terminal, with grayscale conversion and frame skipping to keep it smooth.
 
