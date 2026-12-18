@@ -46,6 +46,19 @@ A Formula 1 companion app built with React Native and Expo (Android today, iOS i
 
 ---
 
+### [WhoseBio](https://github.com/HimC29/WhoseBio)
+
+A daily TikTok bio guessing game — one bio a day, five guesses, and every miss uncovers another hint.
+
+**Live:** https://whosebio.himc29.dev/
+
+**What I worked on:**
+- Flask + SQLite backend with an atomic daily pick that cycles through creators without repeats
+- Hint ladder, UTC puzzle reset, and a guess API that never leaks the answer
+- Vanilla JS front end with localStorage progress and spoiler-free share results
+
+---
+
 ## Connect With Me
 
 <div>
